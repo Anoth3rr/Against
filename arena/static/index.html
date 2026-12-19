@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>红蓝演练场 · 投顾内容风控</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header><div class="shell top">
+    <a href="#overview" class="brand" aria-label="红蓝演练场首页">
+      <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true">
+        <path fill="#fc4955" d="M2 7 17 1 29 6 24 12 17 9 10 12 10 21 4 25 2 19Z"/>
+        <path fill="#e33446" d="m10 12 7-3 7 3-5 5Z"/>
+        <path fill="#3169f5" d="m34 8-1 12-5 8-10 7-12-8 6-5 6 4 7-5 1-7Z"/>
+        <path fill="#1641b9" d="m12 22 13-1-7 5Z"/>
+      </svg>红蓝演练场
+    </a>
+    <nav id="nav"></nav>
+    <div class="tools"><span class="online"><i></i>离线模拟</span><button data-action="help" class="plain" aria-label="使用说明" title="使用说明" id="help"></button></div>
+  </div></header>
+  <main class="shell" id="main"><div class="empty">正在载入本地演练…</div></main>
+  <dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+  <div id="toast" role="status" hidden></div>
+</body>
+</html>
